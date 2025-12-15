@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Bilur | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="grid-bg"></div>
+
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">Aditya.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="btn-cta">Contact Me</a></li>
+            </ul>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <p class="mono-label">Backend Developer</p>
+                <h1>Aditya Bilur</h1>
+                <h2>Building scalable web solutions.</h2>
+                <p class="hero-desc">
+                    I am a <strong>Computer Science Student</strong> specializing in backend development. 
+                    I focus on building accessible and performant web applications using Python & Flask.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#education" class="btn btn-outline">My Resume</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <div class="code-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="code-content">
+                        <p><span class="kwd">class</span> <span class="var">Developer</span>:</p>
+                        <p class="indent"><span class="key">name</span> = <span class="str">"Aditya"</span></p>
+                        <p class="indent"><span class="key">role</span> = <span class="str">"Backend Dev"</span></p>
+                        <p class="indent"><span class="key">stack</span> = [<span class="str">"Python"</span>, <span class="str">"SQL"</span>]</p>
+                        <p class="indent"><span class="key">status</span> = <span class="bool">"Open to work"</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Hello! My name is Aditya and I enjoy creating things that live on the internet. My interest in web development started back in high school when I decided to try editing custom templates.</p>
+                    <p>Fast-forward to today, and I’ve had the privilege of studying <strong>Engineering at BLDEA CET</strong>. My main focus these days is building accessible, inclusive products and digital experiences.</p>
+                    <ul class="tech-list">
+                        <li><i class="fa-solid fa-check"></i> Python (Flask)</li>
+                        <li><i class="fa-solid fa-check"></i> MySQL Database</li>
+                        <li><i class="fa-solid fa-check"></i> Data Structures</li>
+                        <li><i class="fa-solid fa-check"></i> REST APIs</li>
+                    </ul>
+                </div>
+                <div class="about-img">
+                    <div class="img-wrapper">
+                        <img src="image.jpeg" alt="Aditya">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="timeline-wrapper">
+                
+                <div class="timeline-card">
+                    <div class="card-header">
+                        <h3>Bachelor of Engineering (CSE)</h3>
+                        <span class="mono-date">2023 - Present</span>
+                    </div>
+                    <h4>BLDEA CET Engineering College, Vijaypur</h4>
+                    <p>Currently in 5th Semester. Learned core concepts of OS, CN, and DBMS.</p>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="card-header">
+                        <h3>Pre-University (Science)</h3>
+                        <span class="mono-date">Completed 2023</span>
+                    </div>
+                    <h4>PU College, Vijayapur</h4>
+                    <p>PCMB Stream. Secured a score of <span class="highlight">88.00%</span>.</p>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="card-header">
+                        <h3>Secondary School (SSLC)</h3>
+                        <span class="mono-date">Completed 2021</span>
+                    </div>
+                    <h4>High School, Vijayapur</h4>
+                    <p>Karnataka State Board. Secured a score of <span class="highlight">81.60%</span>.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Core Languages</h3>
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend & Tools</h3>
+                    <div class="skill-tags">
+                        <span>Flask</span>
+                        <span>Git & GitHub</span>
+                        <span>VS Code</span>
+                        <span>Postman</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>CS Concepts</h3>
+                    <div class="skill-tags">
+                        <span>OOPs</span>
+                        <span>DBMS</span>
+                        <span>Operating Systems</span>
+                        <span>Data Structures</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+
+            <div class="project-list">
+                <div class="project-item">
+                    <div class="project-content">
+                        <span class="project-overline">Web Development</span>
+                        <h3 class="project-heading">CineSearch Movie App</h3>
+                        <p class="project-desc">
+                            A web application that allows users to view movie ratings and details using the <strong>OMDB API</strong>. It handles JSON data parsing and displays results dynamically.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>API</span>
+                            <span>HTML/CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">View Code &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-content">
+                        <span class="project-overline">Database Management</span>
+                        <h3 class="project-heading">Student Record System</h3>
+                        <p class="project-desc">
+                            A <strong>DBMS</strong> mini-project built with Python and MySQL. It helps administrators manage student attendance, marks, and personal details efficiently.
+                        </p>
+                        <div class="project-tech-list">
+                            <span>Python</span>
+                            <span>MySQL</span>
+                            <span>Tkinter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">View Code &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container narrow centered-text">
+            <h2>Get In Touch</h2>
+            <p class="contact-text">
+                I am currently looking for an <strong>Internship</strong>. Whether you have a question or just want to say hi, feel free to drop me an email!
+            </p>
+            <a href="mailto:aditya@gmail.com" class="btn btn-primary big-btn">Say Hello</a>
+            
+            <div class="contact-footer">
+                <p><i class="fa-solid fa-phone"></i> +91 7204567899</p>
+                <p><i class="fa-solid fa-location-dot"></i> Vijayapur, Karnataka</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <p class="credits">&copy; 2025 Aditya Bilur. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            menuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fa-solid fa-xmark"></i>' 
+                : '<i class="fa-solid fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>
